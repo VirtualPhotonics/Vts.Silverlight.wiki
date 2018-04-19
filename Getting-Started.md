@@ -17,6 +17,6 @@ Clone the source code from GitHub:
 
 * Type ```git clone https://github.com/VirtualPhotonics/Vts.Silverlight.git```
 
-* Once the files are cloned, open the solution file in Visual Studio <clone_root>/Vts/src/Vts.sln
+* Once the files are cloned, open the solution file in Visual Studio <clone_root>/Vts.Silverlight/src/Vts.sln
 * For intructions on building the software in Visual Studio go to [Compile and run the VTS](/VirtualPhotonics/Vts.Silverlight/wiki/Compile-and-run-the-VTS)
 * It is possible to build the solution and run the GUI [without Visual Studio](/VirtualPhotonics/Vts.Silverlight/wiki/Without-Visual-Studio)
